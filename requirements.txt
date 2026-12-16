@@ -1,0 +1,6 @@
+geopandas
+pandas
+pyogrio
+requests
+shapely>=1.8
+urllib3

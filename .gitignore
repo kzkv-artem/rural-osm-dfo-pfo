@@ -1,0 +1,6 @@
+/osm_cache/
+/output/
+.ipynb_checkpoints/
+__pycache__/
+.venv/
+.env
